@@ -2,3 +2,7 @@
 .idea/
 *.xml
 node_modules/
+venv/
+.venv/
+__pycache__/
+.env
